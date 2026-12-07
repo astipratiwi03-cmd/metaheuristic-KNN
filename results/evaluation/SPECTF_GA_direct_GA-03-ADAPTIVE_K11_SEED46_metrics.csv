@@ -1,0 +1,2 @@
+experiment_id,dataset,algorithm,config_id,probability_mode,pc_base,pm_base,k,seed,fitness_validation,scenario,n_selected,feature_reduction_pct,accuracy,precision_macro,recall_macro,f1_macro,runtime_seconds
+SPECTF_GA_direct_GA-03-ADAPTIVE_K11_SEED46,SPECTF,GA,GA-03-ADAPTIVE,adaptive,0.7,0.05,11,46,0.14225589225589225,direct,15,65.90909090909092,0.7777777777777778,0.6575052854122622,0.6575052854122622,0.6575052854122622,0.7134648339997511

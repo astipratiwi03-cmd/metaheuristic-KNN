@@ -1,0 +1,2 @@
+experiment_id,dataset,algorithm,config_id,probability_mode,pc_base,pm_base,k,seed,fitness_validation,scenario,n_selected,feature_reduction_pct,accuracy,precision_macro,recall_macro,f1_macro,runtime_seconds
+Leukemia_HGA_direct_HGA-08-ADAPTIVE_K1_SEED45,Leukemia,Hybrid_GA_SA,HGA-08-ADAPTIVE,adaptive,0.9,0.05,1,45,0.09224791140470177,direct,2374,53.876044297649116,0.8666666666666667,0.8500000000000001,0.8500000000000001,0.8500000000000001,37.685013333000825

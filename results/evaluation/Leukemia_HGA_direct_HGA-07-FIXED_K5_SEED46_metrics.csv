@@ -1,0 +1,2 @@
+experiment_id,dataset,algorithm,config_id,probability_mode,pc_base,pm_base,k,seed,fitness_validation,scenario,n_selected,feature_reduction_pct,accuracy,precision_macro,recall_macro,f1_macro,runtime_seconds
+Leukemia_HGA_direct_HGA-07-FIXED_K5_SEED46,Leukemia,Hybrid_GA_SA,HGA-07-FIXED,fixed,0.7,0.01,5,46,0.1309707920471472,direct,1998,61.181270643093065,0.9333333333333333,0.9545454545454546,0.9,0.9206349206349206,59.80860358400241

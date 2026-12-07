@@ -1,0 +1,2 @@
+experiment_id,dataset,algorithm,config_id,probability_mode,pc_base,pm_base,k,seed,fitness_validation,scenario,n_selected,feature_reduction_pct,accuracy,precision_macro,recall_macro,f1_macro,runtime_seconds
+SPECTF_HGA_direct_HGA-05-ADAPTIVE_K15_SEED45,SPECTF,Hybrid_GA_SA,HGA-05-ADAPTIVE,adaptive,0.7,0.05,15,45,0.1171717171717172,direct,16,63.63636363636363,0.7222222222222222,0.5271739130434783,0.5211416490486258,0.5209934949733885,5.546473666996462

@@ -1,0 +1,2 @@
+experiment_id,dataset,algorithm,config_id,probability_mode,pc_base,pm_base,k,seed,fitness_validation,scenario,n_selected,feature_reduction_pct,accuracy,precision_macro,recall_macro,f1_macro,runtime_seconds
+WDBC_GA_MICC_CLUSTER_GA-05-ADAPTIVE_K9_SEED43,WDBC,GA,GA-05-ADAPTIVE,adaptive,0.7,0.05,9,43,0.05105263157894735,MICC_CLUSTER,3,90.0,0.9385964912280702,0.9475254475254475,0.9216269841269842,0.9322062696457395,2.8212477499982924

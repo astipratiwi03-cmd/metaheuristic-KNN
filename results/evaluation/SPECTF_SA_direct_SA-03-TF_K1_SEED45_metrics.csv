@@ -1,0 +1,2 @@
+experiment_id,dataset,algorithm,config_id,probability_mode,pc_base,pm_base,k,seed,fitness_validation,scenario,n_selected,feature_reduction_pct,accuracy,precision_macro,recall_macro,f1_macro,runtime_seconds
+SPECTF_SA_direct_SA-03-TF_K1_SEED45,SPECTF,SA,SA-03-TF,not_applicable,,,1,45,0.21060606060606057,direct,17,61.36363636363637,0.7222222222222222,0.5590909090909091,0.554968287526427,0.5566502463054187,0.17981483400217257

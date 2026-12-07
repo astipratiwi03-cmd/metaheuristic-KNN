@@ -1,0 +1,2 @@
+experiment_id,dataset,algorithm,config_id,probability_mode,pc_base,pm_base,k,seed,fitness_validation,scenario,n_selected,feature_reduction_pct,accuracy,precision_macro,recall_macro,f1_macro,runtime_seconds
+Leukemia_GA_direct_GA-08-FIXED_K1_SEED42,Leukemia,GA,GA-08-FIXED,fixed,0.9,0.05,1,42,0.08956673790557607,direct,2305,55.216631047211976,0.8666666666666667,0.8500000000000001,0.8500000000000001,0.8500000000000001,7.599580459005665

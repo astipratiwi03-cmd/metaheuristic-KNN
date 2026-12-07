@@ -1,0 +1,2 @@
+experiment_id,dataset,algorithm,config_id,probability_mode,pc_base,pm_base,k,seed,fitness_validation,scenario,n_selected,feature_reduction_pct,accuracy,precision_macro,recall_macro,f1_macro,runtime_seconds
+Leukemia_GA_direct_GA-03-FIXED_K3_SEED45,Leukemia,GA,GA-03-FIXED,fixed,0.7,0.05,3,45,0.09209248105692637,direct,2370,53.95375947153682,0.6666666666666666,0.6388888888888888,0.6499999999999999,0.6411483253588517,5.2718258340028115

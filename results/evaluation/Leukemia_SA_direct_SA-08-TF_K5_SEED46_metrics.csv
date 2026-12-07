@@ -1,0 +1,2 @@
+experiment_id,dataset,algorithm,config_id,probability_mode,pc_base,pm_base,k,seed,fitness_validation,scenario,n_selected,feature_reduction_pct,accuracy,precision_macro,recall_macro,f1_macro,runtime_seconds
+Leukemia_SA_direct_SA-08-TF_K5_SEED46,Leukemia,SA,SA-08-TF,not_applicable,,,5,46,0.15183731623599508,direct,2535,50.74800854866912,0.7333333333333333,0.8571428571428572,0.6,0.5833333333333334,1.5714717500013649

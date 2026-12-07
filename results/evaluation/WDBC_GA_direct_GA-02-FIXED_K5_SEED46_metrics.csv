@@ -1,0 +1,2 @@
+experiment_id,dataset,algorithm,config_id,probability_mode,pc_base,pm_base,k,seed,fitness_validation,scenario,n_selected,feature_reduction_pct,accuracy,precision_macro,recall_macro,f1_macro,runtime_seconds
+WDBC_GA_direct_GA-02-FIXED_K5_SEED46,WDBC,GA,GA-02-FIXED,fixed,0.9,0.05,5,46,0.04035087719298248,direct,5,83.33333333333334,0.956140350877193,0.9550618108920814,0.9503968253968254,0.9526381387619444,2.0536845839960733

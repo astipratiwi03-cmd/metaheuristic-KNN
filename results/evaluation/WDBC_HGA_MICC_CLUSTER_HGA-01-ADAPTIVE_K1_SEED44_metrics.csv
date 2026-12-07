@@ -1,0 +1,2 @@
+experiment_id,dataset,algorithm,config_id,probability_mode,pc_base,pm_base,k,seed,fitness_validation,scenario,n_selected,feature_reduction_pct,accuracy,precision_macro,recall_macro,f1_macro,runtime_seconds
+WDBC_HGA_MICC_CLUSTER_HGA-01-ADAPTIVE_K1_SEED44,WDBC,Hybrid_GA_SA,HGA-01-ADAPTIVE,adaptive,0.7,0.01,1,44,0.058070175438596494,MICC_CLUSTER,3,90.0,0.8947368421052632,0.8902027027027026,0.8819444444444444,0.885733377881724,13.130600874996162

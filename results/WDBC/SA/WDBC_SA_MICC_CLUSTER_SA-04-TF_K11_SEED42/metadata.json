@@ -1,0 +1,77 @@
+{
+  "experiment_id": "WDBC_SA_MICC_CLUSTER_SA-04-TF_K11_SEED42",
+  "dataset": "WDBC",
+  "algorithm": "SA",
+  "config": {
+    "config_id": "SA-04-TF",
+    "T0": 100,
+    "cooling": 0.99,
+    "iters": 300,
+    "Tf": 0.01
+  },
+  "k": 11,
+  "seed": 42,
+  "runtime_seconds": 1.0898953750001965,
+  "scenario": "MICC_CLUSTER",
+  "delta_scale": 100.0,
+  "micc_selected_indices": [
+    20,
+    23,
+    7,
+    22,
+    27,
+    2,
+    0,
+    3,
+    13,
+    6,
+    26,
+    12,
+    25,
+    10,
+    5,
+    21,
+    17,
+    8,
+    1,
+    16
+  ],
+  "n_features_original": 30,
+  "initialization": {
+    "candidate_count": 4,
+    "n_clusters": 1,
+    "cluster_labels": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "center_masks": [
+      "00011110111000010101"
+    ],
+    "representative_masks": [
+      "11010101001001110000"
+    ]
+  },
+  "best_fitness": 0.07105263157894735,
+  "best_error": 0.02631578947368418,
+  "stop_reason": "maximum_iterations",
+  "iterations_completed": 300,
+  "n_selected": 5,
+  "best_mask": "10000000101100001000",
+  "selected_feature_indices": [
+    20,
+    13,
+    26,
+    12,
+    17
+  ],
+  "selected_feature_names": [
+    "feature_21",
+    "feature_14",
+    "feature_27",
+    "feature_13",
+    "feature_18"
+  ],
+  "log_level": "full"
+}

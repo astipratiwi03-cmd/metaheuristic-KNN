@@ -1,0 +1,2 @@
+experiment_id,dataset,algorithm,config_id,probability_mode,pc_base,pm_base,k,seed,fitness_validation,scenario,n_selected,feature_reduction_pct,accuracy,precision_macro,recall_macro,f1_macro,runtime_seconds
+WDBC_SA_MICC_CLUSTER_SA-05-TF_K7_SEED44,WDBC,SA,SA-05-TF,not_applicable,,,7,44,0.06508771929824564,MICC_CLUSTER,3,90.0,0.9035087719298246,0.9075114075114075,0.8839285714285714,0.8934669951575906,0.40007645800506

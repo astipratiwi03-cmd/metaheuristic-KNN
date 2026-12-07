@@ -1,0 +1,2 @@
+experiment_id,dataset,algorithm,config_id,probability_mode,pc_base,pm_base,k,seed,fitness_validation,scenario,n_selected,feature_reduction_pct,accuracy,precision_macro,recall_macro,f1_macro,runtime_seconds
+Leukemia_GA_MICC_CLUSTER_GA-01-ADAPTIVE_K15_SEED43,Leukemia,GA,GA-01-ADAPTIVE,adaptive,0.7,0.01,15,43,0.07640000000000001,MICC_CLUSTER,191,96.28910044686225,1.0,1.0,1.0,1.0,0.9974315419967752

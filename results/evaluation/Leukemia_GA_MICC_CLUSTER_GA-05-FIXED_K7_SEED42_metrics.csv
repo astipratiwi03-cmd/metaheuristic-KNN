@@ -1,0 +1,2 @@
+experiment_id,dataset,algorithm,config_id,probability_mode,pc_base,pm_base,k,seed,fitness_validation,scenario,n_selected,feature_reduction_pct,accuracy,precision_macro,recall_macro,f1_macro,runtime_seconds
+Leukemia_GA_MICC_CLUSTER_GA-05-FIXED_K7_SEED42,Leukemia,GA,GA-05-FIXED,fixed,0.7,0.05,7,42,0.06480000000000001,MICC_CLUSTER,162,96.85253545754809,1.0,1.0,1.0,1.0,1.5440802499942947

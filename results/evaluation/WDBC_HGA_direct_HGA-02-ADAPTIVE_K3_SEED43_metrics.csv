@@ -1,0 +1,2 @@
+experiment_id,dataset,algorithm,config_id,probability_mode,pc_base,pm_base,k,seed,fitness_validation,scenario,n_selected,feature_reduction_pct,accuracy,precision_macro,recall_macro,f1_macro,runtime_seconds
+WDBC_HGA_direct_HGA-02-ADAPTIVE_K3_SEED43,WDBC,Hybrid_GA_SA,HGA-02-ADAPTIVE,adaptive,0.9,0.05,3,43,0.05333333333333334,direct,8,73.33333333333334,0.9035087719298246,0.9144665461121158,0.878968253968254,0.8921475875118259,20.090635624997958

@@ -1,0 +1,2 @@
+experiment_id,dataset,algorithm,config_id,probability_mode,pc_base,pm_base,k,seed,fitness_validation,scenario,n_selected,feature_reduction_pct,accuracy,precision_macro,recall_macro,f1_macro,runtime_seconds
+SPECTF_GA_direct_GA-04-FIXED_K7_SEED45,SPECTF,GA,GA-04-FIXED,fixed,0.9,0.01,7,45,0.1843434343434344,direct,21,52.27272727272727,0.7037037037037037,0.6089030206677266,0.6448202959830867,0.6142857142857143,0.5302400419968762

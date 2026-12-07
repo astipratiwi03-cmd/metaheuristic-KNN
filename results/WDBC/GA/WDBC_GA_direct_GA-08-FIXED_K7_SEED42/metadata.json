@@ -1,0 +1,72 @@
+{
+  "experiment_id": "WDBC_GA_direct_GA-08-FIXED_K7_SEED42",
+  "dataset": "WDBC",
+  "algorithm": "GA",
+  "config": {
+    "config_id": "GA-08-FIXED",
+    "pop": 30,
+    "gens": 50,
+    "pc": 0.9,
+    "pm": 0.05,
+    "probability_mode": "fixed"
+  },
+  "k": 7,
+  "seed": 42,
+  "runtime_seconds": 3.0421185830055038,
+  "scenario": "direct",
+  "micc_selected_indices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29
+  ],
+  "n_features_original": 30,
+  "initialization": {
+    "initialization": "random"
+  },
+  "best_fitness": 0.04070175438596496,
+  "best_error": 0.01754385964912286,
+  "stop_reason": "fitness_stagnation",
+  "generations_completed": 28,
+  "n_selected": 4,
+  "best_mask": "000000001010000000001100000000",
+  "selected_feature_indices": [
+    8,
+    10,
+    20,
+    21
+  ],
+  "selected_feature_names": [
+    "feature_9",
+    "feature_11",
+    "feature_21",
+    "feature_22"
+  ],
+  "log_level": "full"
+}

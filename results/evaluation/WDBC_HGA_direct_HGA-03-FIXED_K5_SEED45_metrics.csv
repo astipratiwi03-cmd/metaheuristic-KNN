@@ -1,0 +1,2 @@
+experiment_id,dataset,algorithm,config_id,probability_mode,pc_base,pm_base,k,seed,fitness_validation,scenario,n_selected,feature_reduction_pct,accuracy,precision_macro,recall_macro,f1_macro,runtime_seconds
+WDBC_HGA_direct_HGA-03-FIXED_K5_SEED45,WDBC,Hybrid_GA_SA,HGA-03-FIXED,fixed,0.7,0.05,5,45,0.04701754385964915,direct,6,80.0,0.8859649122807017,0.9115818111154295,0.8501984126984128,0.8690234202386213,11.994055041999673
